@@ -42,5 +42,15 @@ Users must provide their own API keys from one of the supported AI providers.
 - Status: Under Active Development
 
 ---
+## ⭐ Support & Feedback
+
+Enjoying XM7MDX Zedge Auto?
+
+- Leave feedback and share your experience.
+- Report bugs or suggest improvements through GitHub Issues.
+- Support the project on Gumroad.
+
+[Visit XM7MDX on Gumroad]
+https://xm7mdxelfire.gumroad.com/
 
 Created by XM7MDX

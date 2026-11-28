@@ -38,13 +38,8 @@ Users must provide their own API keys from one of the supported AI providers.
 
 🧪 Development Status
 
-🧪 Development Status
-
 - **Price:Free Experimental Version
 - Status: Under Active Development
-
----
-Created by XM7MDX
 
 ---
 
